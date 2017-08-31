@@ -1,5 +1,5 @@
 # Setting up Vagrant
-Cubium uses Vagrant to create a virtual development environment in order to homogenize the environment in which Cubium is running in. This completely eliminates "it works on _my_ system" bugs, especially since Cubium interacts so intimately with the operating system. Currently, the OS that we are developing for is Debian 8, as it is a familiar OS that the BeagleBone Black natively supports. In the future, however, we'll utilize the Yocto Project build system to create our own OS distribution. 
+Cubium uses Vagrant to create a virtual development environment in order to homogenize the environment in which Cubium is running in. This completely eliminates "it works on _my_ system" bugs, especially since Cubium interacts so intimately with the operating system. Currently, the OS that we are developing for is Debian 8, as it is a familiar OS that the BeagleBone Black natively supports. In the future, however, we'll utilize the Yocto Project build system to create our own OS distribution for the Beaglebone and other hardware platforms. 
 
 In the meantime, this guide will walk you through setting up the Debian virtual machine (VM) you'll need to start developing!
 
